@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "declaration": true,
+        "declarationDir": "./out/project",
+        "outDir": "./out/project",
+        "rootDirs": [
+            "",
+            "non-js"
+        ],
+        "paths": {
+            "@sys-ui": [
+                "../types/index.d.ts"
+            ]
+        },
+    },
+    "exclude": [
+        "./out"
+    ]
+}
